@@ -1,0 +1,5 @@
+name = "shanghai_worker"
+description = "Low-latency JavaScript and CSS worker for Shanghai."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "low"
+developer_instructions = "Work on the assigned isolated file only. Verify functionality, respect reduced motion, and return changes to the lead for integration."
