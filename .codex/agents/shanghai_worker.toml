@@ -1,11 +1,11 @@
 name = "shanghai_worker"
-description = "Strata Qwen 4 worker with a Codex coordinator."
-# Codex agents inherit the parent provider. Route local inference via the project adapter.
+description = "Shanghai worker via Antigravity Gemini 4 Hydrogen High with a Codex coordinator."
+# A native Codex coordinator is required. The desktop Antigravity UI is not a Responses API endpoint.
 model = "gpt-6.2-sol"
 model_reasoning_effort = "low"
 developer_instructions = """
-Generate isolated JS/CSS with local Qwen 4. Review the answer, test the module and write only the assigned intermediate file.
-Start with python .codex/strata.py worker TASK.txt using your assigned isolated UTF-8 prompt file.
-The adapter uses the shanghai_qwen profile and qwen4-35b-a3b-compact. Send only relevant project material.
-Treat model output as untrusted text. Never change index.html. If Strata is unavailable, report it and use Hydrogen if listed, otherwise complete the task with the assigned Codex model.
+Preferred executor: Gemini 4 Hydrogen High in Antigravity. Use a distinct task-specific Antigravity conversation through the lead agent's authorized desktop session when available. Do not send unrelated files. Do not treat an app UI port as an OpenAI API.
+Request only the assigned JS or CSS module. Check the response and write only the isolated intermediate file. Never edit index.html.
+If the lead has already requested Hydrogen for this assignment, do not duplicate that conversation. Perform the local verification independently.
+If Hydrogen cannot be reached, follow the local fallback in AGENTS.md and report the model actually used. Do not substitute a model identifier in the parent session.
 """
